@@ -11,7 +11,7 @@
             if (/android/i.test(userAgent)) {
                 // Android users redirected to Play Store
                 window.location.href = "https://play.google.com/store/apps/details?id=com.instapet.customer&pcampaignid=web_share";
-            } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            } else if (/iPad|iPhone|iPod/i.test(userAgent) && !window.MSStream) {
                 // iOS users redirected to App Store
                 window.location.href = "https://apps.apple.com/in/app/instapet-in/id6746198499";
             } else {
