@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>App Redirect</title>
+    <script>
+        window.onload = function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            
+            if (/android/i.test(userAgent)) {
+                // Android users redirected to Play Store
+                window.location.href = "https://play.google.com/store/apps/details?id=com.instapet.customer&pcampaignid=web_share";
+            } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                // iOS users redirected to App Store
+                window.location.href = "https://apps.apple.com/in/app/instapet-in/id6746198499";
+            } else {
+                // Other users go to your website or fallback
+                window.location.href = "https://instapet.in/";
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>Redirecting to the correct app store...</p>
+</body>
+</html>
